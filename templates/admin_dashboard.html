@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card p-4 shadow bg-danger text-white">
+<h2>Admin Dashboard</h2>
+<p>Welcome {{ current_user.username }}</p>
+<a class="btn btn-light" href="{{ url_for('logout') }}">Logout</a>
+</div>
+
+{% endblock %}
